@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtTn0HigQMWcNYadVd9jy3ymhx3uyn1aKX5lK0w0m/Qlmfr08+/b+pxlFnV7xtZypEz53xNoszI5ouXyPe2JNkD4se3ksNdmn0/0QnCWTDRy3PC14rXMiwC/rsoujDmm2PyYqUAKY9JlKl5PwIkc0RknA8zA1gxkPzG1vQ3mlrAnjA6KO2WeDeEC+la3dCRtF7qlf34eED3yHz1cBdwqPQB08/AvPRUuJZcsyANtkngDimkxCQUfb+stFXWB0Kwq/XDcivA/cUGVfjZQ+C0zfPMYRYgNU1+sD/iz3xxZDKMUuAwO08rFrHw9vTTuaPtAHr0xzeRLHf2Bl6jgQSyyuoQIDAQAB",
+  "name": "PromptPad — test-notities naar prompts",
+  "version": "0.1.0",
+  "description": "Leg tijdens het testen notities vast over design en functionaliteit, en zet ze om in kant-en-klare prompts.",
+  "permissions": ["sidePanel", "tabs", "scripting", "storage", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "PromptPad openen"
+  },
+  "commands": {
+    "open_panel": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "PromptPad side panel openen"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

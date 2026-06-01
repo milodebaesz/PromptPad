@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+
+# Privésleutel van de extensie — NOOIT committen. Alleen nodig om later een
+# .crx/Web Store-build te ondertekenen; de publieke helft staat in manifest.json.
+extension-key.pem
